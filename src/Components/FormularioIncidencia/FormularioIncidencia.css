@@ -1,0 +1,59 @@
+.campos,
+.campos label {
+  display: grid;
+}
+
+.campos {
+  gap: 16px;
+}
+
+.campos label {
+  gap: 6px;
+  font-weight: 600;
+}
+
+.campos p {
+  margin: 0;
+}
+
+.campos input,
+.campos select,
+.campos textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+  background-color: #fff;
+  color: inherit;
+  font: inherit;
+  font-weight: 400;
+}
+
+.campos textarea {
+  resize: vertical;
+}
+
+.campos button {
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #1d4ed8;
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.campos button:hover:enabled {
+  background-color: #1e40af;
+}
+
+.campos button:disabled {
+  background-color: #64748b;
+  cursor: default;
+}
+
+.campos [role="status"] {
+  color: #166534;
+  overflow-wrap: anywhere;
+}
